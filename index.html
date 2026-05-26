@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en" class="dark-theme">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Official Portal of SFI Rajiv Gandhi Institute of Technology, Kottayam">
+    <title>SFI RIT Kottayam | Official Portal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="noise-overlay"></div>
+
+    <header class="primary-header">
+        <div class="container nav-container">
+            <div class="brand-logo">
+                <span class="logo-text">SFI RIT</span>
+                <span class="logo-dot"></span>
+            </div>
+            <nav class="primary-nav">
+                <ul class="nav-list">
+                    <li><a href="secretariat.html" class="nav-link">The Unit</a></li>
+                    <li><a href="events.html" class="nav-link">Signatures</a></li>
+                    <li><a href="campus-radar.html" class="nav-link">Campus Radar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section" id="home">
+            <div class="container hero-content">
+                <h1 class="hero-title reveal-text">
+                    Independence.<br>
+                    Democracy.<br>
+                    <span class="text-accent">Socialism.</span>
+                </h1>
+                <p class="hero-subtitle reveal-fade">
+                    The vanguard of student rights at Rajiv Gandhi Institute of Technology, Kottayam. Educate, Organize, Agitate.
+                </p>
+                <div class="hero-actions reveal-fade" style="transition-delay: 0.2s;">
+                    <a href="secretariat.html" class="btn btn-primary">Discover Our Legacy</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="features-section section-padding" id="features">
+            <div class="container">
+                <h2 class="section-title">Quick Links <span class="title-line"></span></h2>
+                <div class="grid-layout layout-2-2">
+                    <a href="secretariat.html" class="glass-card feature-card reveal-up no-text-decoration">
+                        <div class="card-content">
+                            <h3 class="card-title">The Unit</h3>
+                            <p>Meet our leadership and learn about the Unit Secretariat, the backbone of our organization.</p>
+                            <span class="cta-text">Explore →</span>
+                        </div>
+                    </a>
+                    
+                    <a href="events.html" class="glass-card feature-card reveal-up no-text-decoration" style="transition-delay: 0.1s;">
+                        <div class="card-content">
+                            <h3 class="card-title">SFI Signatures</h3>
+                            <p>Discover our flagship cultural and academic events that define our campus presence.</p>
+                            <span class="cta-text">Explore →</span>
+                        </div>
+                    </a>
+
+                    <a href="campus-radar.html" class="glass-card feature-card reveal-up no-text-decoration" style="transition-delay: 0.2s;">
+                        <div class="card-content">
+                            <h3 class="card-title">Campus Radar</h3>
+                            <p>Stay updated with all major events happening across our campus throughout the year.</p>
+                            <span class="cta-text">Explore →</span>
+                        </div>
+                    </a>
+
+                    <a href="test.html" class="glass-card feature-card reveal-up no-text-decoration" style="transition-delay: 0.3s;">
+                        <div class="card-content">
+                            <h3 class="card-title">Mock Test Portal</h3>
+                            <p>Prepare for entrance and semester exams with our secure assessment environment.</p>
+                            <span class="cta-text">Explore →</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="primary-footer">
+        <div class="container">
+            <p>&copy; 2026 Students' Federation of India - RIT Unit. <br>Designed with Resistance and Code.</p>
+        </div>
+    </footer>
+
+    <div id="secure-test-environment" class="hidden">
+        <div class="test-header-bar">
+            <div class="brand">SFI RIT Secure Assessment</div>
+            <div class="timer" id="test-timer">60:00</div>
+        </div>
+        <div class="test-container">
+            <div class="question-block">
+                <h3>Q1. In which year was the Students' Federation of India formed?</h3>
+                <div class="options">
+                    <label class="custom-radio">
+                        <input type="radio" name="q1" value="a">
+                        <span class="radio-mark"></span>
+                        1970
+                    </label>
+                    <label class="custom-radio">
+                        <input type="radio" name="q1" value="b">
+                        <span class="radio-mark"></span>
+                        1964
+                    </label>
+                    <label class="custom-radio">
+                        <input type="radio" name="q1" value="c">
+                        <span class="radio-mark"></span>
+                        1980
+                    </label>
+                </div>
+            </div>
+            <button id="submit-test-btn" class="btn btn-primary">Submit Assessment</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

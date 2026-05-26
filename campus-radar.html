@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en" class="dark-theme">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Campus Radar - All Campus Events at RIT Kottayam">
+    <title>Campus Radar | SFI RIT Kottayam</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="noise-overlay"></div>
+
+    <header class="primary-header">
+        <div class="container nav-container">
+            <div class="brand-logo">
+                <a href="index.html" class="logo-link">
+                    <span class="logo-text">SFI RIT</span>
+                    <span class="logo-dot"></span>
+                </a>
+            </div>
+            <nav class="primary-nav">
+                <ul class="nav-list">
+                    <li><a href="secretariat.html" class="nav-link">The Unit</a></li>
+                    <li><a href="events.html" class="nav-link">Signatures</a></li>
+                    <li><a href="campus-radar.html" class="nav-link active">Campus Radar</a></li>
+                    <li><a href="test.html" class="nav-link btn-nav">Mock Test</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section page-hero" id="home">
+            <div class="container hero-content">
+                <h1 class="hero-title reveal-text">
+                    Campus Radar
+                </h1>
+                <p class="hero-subtitle reveal-fade">
+                    Stay tuned to all major events across campus
+                </p>
+            </div>
+        </section>
+
+        <section class="campus-radar-section section-padding" id="general-events">
+            <div class="container">
+                <h2 class="section-title">Major Campus Events <span class="title-line"></span></h2>
+                <div class="events-timeline">
+                    <div class="event-card glass-card reveal-up">
+                        <div class="event-header">
+                            <h3 class="event-title">Ritu '26</h3>
+                            <span class="event-category">Tech Fest</span>
+                        </div>
+                        <div class="event-body">
+                            <p>The premier technology festival celebrating innovation, coding, and digital creativity. Featuring workshops, hackathons, and cutting-edge tech showcases.</p>
+                            <div class="event-details">
+                                <span class="detail">🖥️ Technology</span>
+                                <span class="detail">🔧 Technical</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="event-card glass-card reveal-up" style="transition-delay: 0.1s;">
+                        <div class="event-header">
+                            <h3 class="event-title">Aaravam</h3>
+                            <span class="event-category">Arts Fest</span>
+                        </div>
+                        <div class="event-body">
+                            <p>A grand celebration of arts, music, dance, and theater. Where creativity meets passion and students showcase their artistic talents.</p>
+                            <div class="event-details">
+                                <span class="detail">🎭 Arts</span>
+                                <span class="detail">🎨 Creative</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="event-card glass-card reveal-up" style="transition-delay: 0.2s;">
+                        <div class="event-header">
+                            <h3 class="event-title">Kurisumala</h3>
+                            <span class="event-category">Nature Trek</span>
+                        </div>
+                        <div class="event-body">
+                            <p>An adventure-filled nature trek connecting students with the outdoors. Building bonds and environmental awareness through exploration and camaraderie.</p>
+                            <div class="event-details">
+                                <span class="detail">🏔️ Adventure</span>
+                                <span class="detail">🌿 Nature</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="upcoming-section section-padding" id="upcoming">
+            <div class="container">
+                <h2 class="section-title">Coming Soon <span class="title-line"></span></h2>
+                
+                <div class="coming-soon-list">
+                    <div class="coming-item glass-card reveal-up">
+                        <div class="item-month">Next</div>
+                        <div class="item-details">
+                            <h4>Sports Meet</h4>
+                            <p>Inter-college sports competitions showcasing athletic excellence.</p>
+                        </div>
+                    </div>
+
+                    <div class="coming-item glass-card reveal-up" style="transition-delay: 0.1s;">
+                        <div class="item-month">Q3</div>
+                        <div class="item-details">
+                            <h4>Seminar Series</h4>
+                            <p>Engaging lectures on contemporary social and political issues.</p>
+                        </div>
+                    </div>
+
+                    <div class="coming-item glass-card reveal-up" style="transition-delay: 0.2s;">
+                        <div class="item-month">Q4</div>
+                        <div class="item-details">
+                            <h4>Farewell Ceremony</h4>
+                            <p>Honoring graduating batches and their contribution to campus activism.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="primary-footer">
+        <div class="container">
+            <p>&copy; 2026 Students' Federation of India - RIT Unit. <br>Designed with Resistance and Code.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

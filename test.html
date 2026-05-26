@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en" class="dark-theme">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mock Test Portal - SFI RIT Kottayam">
+    <title>Mock Test Portal | SFI RIT Kottayam</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="noise-overlay"></div>
+
+    <header class="primary-header">
+        <div class="container nav-container">
+            <div class="brand-logo">
+                <a href="index.html" class="logo-link">
+                    <span class="logo-text">SFI RIT</span>
+                    <span class="logo-dot"></span>
+                </a>
+            </div>
+            <nav class="primary-nav">
+                <ul class="nav-list">
+                    <li><a href="secretariat.html" class="nav-link">The Unit</a></li>
+                    <li><a href="events.html" class="nav-link">Signatures</a></li>
+                    <li><a href="campus-radar.html" class="nav-link">Campus Radar</a></li>
+                    <li><a href="test.html" class="nav-link active btn-nav">Mock Test</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section page-hero" id="home">
+            <div class="container hero-content">
+                <h1 class="hero-title reveal-text">
+                    Mock Test Portal
+                </h1>
+                <p class="hero-subtitle reveal-fade">
+                    Secure assessment environment for entrance and semester preparation
+                </p>
+            </div>
+        </section>
+
+        <section class="test-info-section section-padding" id="info">
+            <div class="container">
+                <h2 class="section-title">About This Portal <span class="title-line"></span></h2>
+                
+                <div class="grid-layout layout-1-2">
+                    <article class="glass-card info-card reveal-up">
+                        <div class="card-content">
+                            <h3 class="card-title">Purpose</h3>
+                            <p>This secure mock testing platform helps students prepare for entrance exams and semester assessments. Our system maintains academic integrity through rigorous anti-cheat measures.</p>
+                        </div>
+                    </article>
+
+                    <article class="glass-card info-card reveal-up" style="transition-delay: 0.1s;">
+                        <div class="card-content">
+                            <h3 class="card-title">Features</h3>
+                            <ul>
+                                <li>Timed assessments with real exam conditions</li>
+                                <li>Comprehensive question bank</li>
+                                <li>Instant result evaluation</li>
+                                <li>Performance analytics</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="mock-test-section section-padding" id="mock-test">
+            <div class="container">
+                <div class="test-portal-wrapper glass-card reveal-fade">
+                    <div class="portal-header">
+                        <h2>Entrance & Semester Prep</h2>
+                        <span class="security-badge">Shield Security Level: MAXIMUM</span>
+                    </div>
+                    <div class="portal-body">
+                        <div class="security-info">
+                            <h3>⚠️ Security Notice</h3>
+                            <p class="warning-text">
+                                <strong>Strict Anti-Cheat Engine is Active.</strong><br>
+                                This environment requires continuous window focus. Tab-switching, minimizing the browser, or clicking outside the window will trigger an immediate, irreversible page closure and test termination.
+                            </p>
+                        </div>
+                        
+                        <div class="test-requirements">
+                            <h3>Requirements</h3>
+                            <ul class="req-list">
+                                <li>✓ Stable internet connection</li>
+                                <li>✓ Modern web browser (Chrome, Firefox, Safari, Edge)</li>
+                                <li>✓ Quiet environment for 1 hour</li>
+                                <li>✓ Full screen capacity</li>
+                                <li>✓ No external aids or resources</li>
+                            </ul>
+                        </div>
+
+                        <button id="init-test-btn" class="btn btn-accent btn-large">Initialize Secure Environment</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section section-padding" id="faq">
+            <div class="container">
+                <h2 class="section-title">Frequently Asked Questions <span class="title-line"></span></h2>
+                
+                <div class="faq-list">
+                    <div class="faq-item glass-card reveal-up">
+                        <h4 class="faq-question">How long is the test?</h4>
+                        <p class="faq-answer">The mock test is designed for 60 minutes, simulating real exam conditions.</p>
+                    </div>
+
+                    <div class="faq-item glass-card reveal-up" style="transition-delay: 0.1s;">
+                        <h4 class="faq-question">What happens if I switch tabs?</h4>
+                        <p class="faq-answer">The secure environment will immediately close and terminate your test. Results will not be saved.</p>
+                    </div>
+
+                    <div class="faq-item glass-card reveal-up" style="transition-delay: 0.2s;">
+                        <h4 class="faq-question">Can I retake the test?</h4>
+                        <p class="faq-answer">Yes, you can take the test multiple times. Each attempt is recorded separately.</p>
+                    </div>
+
+                    <div class="faq-item glass-card reveal-up" style="transition-delay: 0.3s;">
+                        <h4 class="faq-question">How are results calculated?</h4>
+                        <p class="faq-answer">Results are calculated based on correct answers, and instant feedback is provided upon submission.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="primary-footer">
+        <div class="container">
+            <p>&copy; 2026 Students' Federation of India - RIT Unit. <br>Designed with Resistance and Code.</p>
+        </div>
+    </footer>
+
+    <div id="secure-test-environment" class="hidden">
+        <div class="test-header-bar">
+            <div class="brand">SFI RIT Secure Assessment</div>
+            <div class="timer" id="test-timer">60:00</div>
+        </div>
+        <div class="test-container">
+            <div class="question-block">
+                <h3>Q1. In which year was the Students' Federation of India formed?</h3>
+                <div class="options">
+                    <label class="custom-radio">
+                        <input type="radio" name="q1" value="a">
+                        <span class="radio-mark"></span>
+                        1970
+                    </label>
+                    <label class="custom-radio">
+                        <input type="radio" name="q1" value="b">
+                        <span class="radio-mark"></span>
+                        1964
+                    </label>
+                    <label class="custom-radio">
+                        <input type="radio" name="q1" value="c">
+                        <span class="radio-mark"></span>
+                        1980
+                    </label>
+                </div>
+            </div>
+            <button id="submit-test-btn" class="btn btn-primary">Submit Assessment</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
